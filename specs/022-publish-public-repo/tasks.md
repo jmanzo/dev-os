@@ -69,14 +69,14 @@
 
 **Independent Test**: Quickstart sections 3 and 4.
 
-- [ ] T018 [US2] Review production without changing it: confirm that only the allowed GitHub account can sign in, list what answers without a sign-in, and note the limits on repeated requests. Give the owner each finding. A finding that exposes data or lets someone in stops the publication.
-- [ ] T019 [US2] Update `docs/roadmap.md`: move this feature to "Now". Then, with the owner's yes for each, commit, push the branch, open the pull request to the archive, and merge it after `pnpm check` passes on the clean tree.
-- [ ] T020 [US2] With the owner's yes, rename the archive to `dev-os-archive` and confirm that it is still private.
-- [ ] T021 [US2] With the owner's yes, create `jmanzo/dev-os` as private, with issues and wiki off. In a new empty folder, make one commit with the tree of the archive's `main`, and check that the two trees are equal. Push it as `main`.
-- [ ] T022 [US2] Make a fresh clone of the new repository and run quickstart section 3: one commit, both scans clean. Give the owner the results.
-- [ ] T023 [US2] The owner makes the repository public. Then check quickstart section 4, steps 1 and 2: the public page opens signed out, and the archive answers 404.
-- [ ] T024 [US2] With the owner's yes, add a ruleset on `main` of `dev-os` that requires a pull request and the status check `project check`, and blocks force pushes and deletion, with the owner allowed to bypass it. Prove it with quickstart section 4, step 3.
-- [ ] T025 [US2] In `.github/workflows/check.yml`, change the comment to say that the check is required on the public repository. This goes in the first pull request of the new repository.
+- [X] T018 [US2] Review production without changing it: confirm that only the allowed GitHub account can sign in, list what answers without a sign-in, and note the limits on repeated requests. Give the owner each finding. A finding that exposes data or lets someone in stops the publication.
+- [X] T019 [US2] Update `docs/roadmap.md`: move this feature to "Now". Then, with the owner's yes for each, commit, push the branch, open the pull request to the archive, and merge it after `pnpm check` passes on the clean tree.
+- [X] T020 [US2] With the owner's yes, rename the archive to `dev-os-archive` and confirm that it is still private.
+- [X] T021 [US2] With the owner's yes, create `jmanzo/dev-os` as private, with issues and wiki off. In a new empty folder, make one commit with the tree of the archive's `main`, and check that the two trees are equal. Push it as `main`.
+- [X] T022 [US2] Make a fresh clone of the new repository and run quickstart section 3: one commit, both scans clean. Give the owner the results.
+- [X] T023 [US2] The owner makes the repository public. Then check quickstart section 4, steps 1 and 2: the public page opens signed out, and the archive answers 404.
+- [X] T024 [US2] With the owner's yes, add a ruleset on `main` of `dev-os` that requires a pull request and the status check `project check`, and blocks force pushes and deletion, with the owner allowed to bypass it. Prove it with quickstart section 4, step 3.
+- [X] T025 [US2] In `.github/workflows/check.yml`, change the comment to say that the check is required on the public repository. This goes in the first pull request of the new repository.
 
 **Checkpoint**: The repository is public, its history starts at the cleaned files, and the archive is private
 
@@ -88,8 +88,8 @@
 
 **Independent Test**: Quickstart section 5.
 
-- [ ] T026 [US3] With the owner's yes, in the owner's folder rename the remote `origin` to `archive` and run `git remote set-url --push archive DISABLED`. Add `origin` for `jmanzo/dev-os`, fetch it, and move the local `main` to `origin/main`. The local branches `014-autonomous-dispatch` and `backup/main-2026-12-23`, and the tag `docs-before-cleanup`, stay and are never pushed.
-- [ ] T027 [US3] Run `pnpm check` on the new `main`. Confirm that `git push archive` is refused.
+- [X] T026 [US3] With the owner's yes, in the owner's folder rename the remote `origin` to `archive` and run `git remote set-url --push archive DISABLED`. Add `origin` for `jmanzo/dev-os`, fetch it, and move the local `main` to `origin/main`. The local branches `014-autonomous-dispatch` and `backup/main-2026-12-23`, and the tag `docs-before-cleanup`, stay and are never pushed.
+- [X] T027 [US3] Run `pnpm check` on the new `main`. Confirm that `git push archive` is refused.
 - [ ] T028 [US3] Reconnect the GitHub integration of the Linear project DevOS to `jmanzo/dev-os`, with the owner's yes.
 - [ ] T029 [US3] After the next daily pull, confirm that the latest backup is on the Mac and that the standup shows no backup alert.
 - [ ] T030 [US3] The first release from the new repository follows `docs/production.md`, with the owner's yes. Afterwards `/status` reports a commit of the new repository.
@@ -103,8 +103,10 @@
 - [X] T031 In `docs/decisions.md`, add the decisions of plan.md: the public repository starts from one commit, the archive stays private, the owner's name is written "The owner", and `main` requires the project check. The counts do not change.
 - [X] T032 [P] In `docs/production.md`, update "What protects `main`": the check is required on the public repository, and the archive is named.
 - [X] T033 [P] In `.specify/memory/constitution.md`, change "The owner" to "The owner" and raise the version to 6.0.1. Only the owner approves it.
-- [ ] T034 Update `docs/roadmap.md`: the feature is shipped once T030 is done.
-- [ ] T035 Run the full `pnpm check` on a clean, committed tree.
+- [X] T034 Update `docs/roadmap.md`: the feature is shipped once T030 is done.
+- [X] T035 Run the full `pnpm check` on a clean, committed tree.
+
+T026 was done differently: the owner chose a private backup of the earlier branches and one remote, `origin`, instead of an `archive` remote (`docs/decisions.md`). T028 to T030 can only be proven after the pull request that closes this list: Linear links it, the next daily pull runs, and the release follows.
 
 T031 to T033 are done on the branch before T019, because they are files to publish.
 

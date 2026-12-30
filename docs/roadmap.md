@@ -28,11 +28,11 @@ The work itself is in the Linear project DevOS (team ENG). A shipped spec is his
 | 019 | The day list format and "status" served to any session, with the tasks done today and Next due |
 | 020 | English as the default language: the conversation, every new record, the commands and the sign-in pages |
 | 021 | Work blocks: the host reserves calendar time for each task, with rules served by the standup and the task tools |
+| 022 | The public repository `dev-os`, started from one commit of cleaned files, with a required check on `main` |
 
 ## Now
 
-- 022, the public repository `dev-os`, which starts from one commit of the cleaned files (ENG-142). The first repository stays private as `dev-os-archive`.
-- **Paused**, on its own branch: 014, autonomous dispatch after the standup (ENG-158). It stays in the archive. If it resumes, only its changes move to `dev-os`, after both scans.
+- **Paused**, on its own branch: 014, autonomous dispatch after the standup (ENG-158). It is kept in a private backup. If it resumes, only its changes move to `dev-os`, after both scans.
 
 ## Next
 

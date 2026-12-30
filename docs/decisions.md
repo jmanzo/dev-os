@@ -114,5 +114,6 @@ The standup returns every task that needs attention today, in the order to work 
 
 - **The public repository starts from one commit.** The history of the first repository, and the diffs of 11 of its pull requests, hold client names and the path of the owner's Mac. Cleaning the files does not clean either one, and rewriting the history would leave the pull requests as GitHub keeps them. So the cleaned files were published as `dev-os`, with no earlier commit.
 - **The first repository stays private, as `dev-os-archive`.** Its history and pull requests stay as they are, and nothing is pushed to it again.
+- **The owner's folder knows only the public repository.** `origin` is its one remote, and the branches with the earlier history were removed from it, so no push can publish them. They are kept in a private backup outside the folder. This replaces FR-013 of spec 022, which kept the archive as a second remote.
 - **The owner's name is written "the owner" in the repository.** A rule test fails the project check when a tracked file holds the name. It stays only in the copyright line of the license and as the author of the commits.
 - **`main` of the public repository requires the project check.** GitHub allows this on a public repository of the Free plan. The guard on the Mac stays, and it is the one that checks the timing tests.
