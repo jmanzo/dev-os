@@ -64,7 +64,7 @@ function build(dailyStore: DailyStore) {
   const voided = pay(a1, '2026-09-01', '520.00');
   appendNow(store, engagementSubject(a1), key(), [{ type: 'event_voided', data: { reason: 'wrong amount' }, voids: voided.events[0]?.sequence ?? 0 }]);
   const b2 = w.engagement(b, 'Second store', { stage: 'active', source: 'referral', earlierEngagementId: b1 }, '2026-09-05');
-  pay(b2, '2026-09-10', '200.00');
+  pay(b2, '2026-09-10', '230.00');
   spend('upwork', '2026-10-01', '10.00');
   const d1 = w.engagement(d, 'Migration', { stage: 'contacted', source: 'upwork' }, '2026-10-02');
   activate(d1, '2026-10-05');
@@ -85,7 +85,7 @@ describe('acquisition_report against figures computed by hand (US2)', () => {
       period: { from: null, to: null },
       rows: [
         { source: 'upwork', subject: upwork, version: versionOf(upwork), spend: '187.00', prospects: 3, acquisitions: 3, acquisitionCost: '62.33', netReceived: '2000.00', roi: '9.7x' },
-        { source: 'referral', subject: referral, version: versionOf(referral), spend: '20.00', prospects: 2, acquisitions: 0, acquisitionCost: 'n/a', netReceived: '200.00', roi: '9.0x' },
+        { source: 'referral', subject: referral, version: versionOf(referral), spend: '20.00', prospects: 2, acquisitions: 0, acquisitionCost: 'n/a', netReceived: '230.00', roi: '10.5x' },
         { source: null, subject: null, version: null, spend: '0.00', prospects: 1, acquisitions: 0, acquisitionCost: 'n/a', netReceived: '0.00', roi: 'n/a' },
       ],
     });
@@ -94,7 +94,7 @@ describe('acquisition_report against figures computed by hand (US2)', () => {
       period: { from: '2026-07-01', to: '2026-09-30' },
       rows: [
         { source: 'upwork', subject: upwork, version: versionOf(upwork), spend: '77.00', prospects: 1, acquisitions: 2, acquisitionCost: '38.50', netReceived: '1300.00', roi: '15.9x' },
-        { source: 'referral', subject: referral, version: versionOf(referral), spend: '20.00', prospects: 2, acquisitions: 0, acquisitionCost: 'n/a', netReceived: '200.00', roi: '9.0x' },
+        { source: 'referral', subject: referral, version: versionOf(referral), spend: '20.00', prospects: 2, acquisitions: 0, acquisitionCost: 'n/a', netReceived: '230.00', roi: '10.5x' },
         { source: null, subject: null, version: null, spend: '0.00', prospects: 1, acquisitions: 0, acquisitionCost: 'n/a', netReceived: '0.00', roi: 'n/a' },
       ],
     });

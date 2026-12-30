@@ -5,7 +5,7 @@ describe('parseDollars', () => {
   test.each([
     ['14.99', 1499],
     ['14.9', 1490],
-    ['450', 45000],
+    ['455', 45500],
     ['0.01', 1],
     ['0', 0],
   ])('%s is %i cents', (text, cents) => {
@@ -35,7 +35,7 @@ describe('acquisitionCostText', () => {
   test.each([
     [51260, 7, '73.23'],
     [40000, 4, '100.00'],
-    [20000, 3, '66.67'],
+    [20500, 3, '68.33'],
     [10000, 3, '33.33'],
     [0, 2, '0.00'],
   ])('%i cents over %i is %s', (spend, acquisitions, text) => {

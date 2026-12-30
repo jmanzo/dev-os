@@ -1,5 +1,5 @@
 # The project check on GitHub (spec 012).
-# It informs and does not enforce: the local guard on the Mac protects main (docs/production.md).
+# A ruleset requires it to merge into main. The local guard on the Mac also runs the timing tests (docs/production.md).
 name: check
 
 on:
