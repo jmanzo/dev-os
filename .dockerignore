@@ -1,0 +1,10 @@
+.git
+data
+specs
+tests
+fixtures
+node_modules
+docs
+.env*
+*.log
+coverage

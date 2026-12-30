@@ -1,0 +1,1 @@
+The owner wants to work on the engagement "{engagement}". Find the exact ID of the engagement that "{engagement}" names in the latest standup result of this session, calling `standup` first if there is none. If the text matches more than one engagement, or none, ask the owner which one he means. Then call `engagement_brief` with that ID.

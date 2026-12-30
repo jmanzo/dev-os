@@ -1,0 +1,14 @@
+#!/bin/sh
+[ "$1" = "prepared" ] || exit 0
+common=$(cd "$(git rev-parse --git-common-dir)" && pwd)
+record="$common/devos/verified-trees"
+while read -r old new ref; do
+  [ "$ref" = "refs/heads/main" ] || continue
+  case "$new" in *[!0]*) ;; *) continue ;; esac
+  tree=$(git rev-parse "$new^{tree}")
+  if [ ! -f "$record" ] || ! grep -qxF "$tree" "$record"; then
+    echo 'main only accepts commits whose tree passed `pnpm check`.' >&2
+    echo 'Run `pnpm check` on the branch with a clean tree, then `git merge --ff-only <branch>`.' >&2
+    exit 1
+  fi
+done

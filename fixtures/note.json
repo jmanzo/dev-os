@@ -1,0 +1,8 @@
+[
+  {
+    "id": "nte-northwind-invoices",
+    "engagement_id": "eng-northwind-store",
+    "note_kind": "rule",
+    "text": "Facturas en USD, a 30 días."
+  }
+]

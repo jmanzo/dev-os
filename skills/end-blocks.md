@@ -1,0 +1,1 @@
+Delete the work blocks of this task that have not started, even one the owner moved. They are the calendar events whose description is only its ID and a time, such as `tsk_12 2026-12-28 09:00-10:00`. Change no other event and send no notification. The owner approved this in advance: do not ask, tell him what you deleted. If the calendar fails, say so and go on.

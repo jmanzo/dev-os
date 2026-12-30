@@ -1,0 +1,78 @@
+{
+  "manifest": 1,
+  "folder": "harbor-goods-ads",
+  "fichaUpdated": "2026-12-04",
+  "organizations": [
+    {
+      "slug": "harbor-goods",
+      "name": "Harbor Goods Example Co"
+    },
+    {
+      "slug": "sample-studio",
+      "name": "Sample Studio Example"
+    }
+  ],
+  "client": "harbor-goods",
+  "contacts": [
+    {
+      "slug": "rita-sample",
+      "name": "Rita Example Two",
+      "organization": "harbor-goods",
+      "role": "client",
+      "channels": [
+        {
+          "id": "ch-rita-email",
+          "name": "Gmail",
+          "value": "rita@example.com"
+        }
+      ]
+    },
+    {
+      "slug": "bea-sample",
+      "name": "Bea Example",
+      "organization": "sample-studio",
+      "role": "third_party",
+      "channels": []
+    }
+  ],
+  "engagement": {
+    "name": "Harbor Goods Example Co, anuncios",
+    "engagementType": "scoped",
+    "stage": "active",
+    "serviceLine": "ads",
+    "source": "referral"
+  },
+  "channels": [],
+  "notes": [
+    {
+      "id": "contract-1",
+      "kind": "contract",
+      "text": "Precio fijo USD 600, un punto de pago."
+    },
+    {
+      "id": "rule-1",
+      "kind": "rule",
+      "text": "Bea Example aprueba los textos antes de publicar."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Seguimiento a Rita Example: aprobación del hito",
+      "dueDate": "2026-12-08"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "path": "bitacora.md",
+      "title": "Bitácora hasta el corte"
+    },
+    {
+      "id": "doc-2",
+      "path": "bitacora-2025.md",
+      "title": "Bitácora anterior"
+    }
+  ],
+  "leftOut": []
+}

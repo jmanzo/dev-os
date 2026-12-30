@@ -1,0 +1,62 @@
+{
+  "manifest": 1,
+  "folder": "maple-prospect",
+  "fichaUpdated": "2026-12-03",
+  "organizations": [
+    {
+      "slug": "maple",
+      "name": "Maple Example Co"
+    }
+  ],
+  "client": "maple",
+  "contacts": [
+    {
+      "slug": "leo-sample",
+      "name": "Leo Example",
+      "organization": "maple",
+      "role": "client",
+      "channels": [
+        {
+          "id": "ch-leo-phone",
+          "name": "WhatsApp",
+          "value": "+1 555 0142"
+        }
+      ]
+    }
+  ],
+  "engagement": {
+    "name": "Maple Example Co, propuesta",
+    "engagementType": "scoped",
+    "stage": "proposal",
+    "source": "upwork"
+  },
+  "channels": [],
+  "notes": [
+    {
+      "id": "decision-1",
+      "kind": "decision",
+      "text": "La propuesta cubre solo el rediseño del catálogo."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Seguimiento a Leo Example: respuesta a la propuesta",
+      "dueDate": "2026-12-09"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "path": "bitacora.md",
+      "title": "Bitácora hasta el corte"
+    }
+  ],
+  "leftOut": [
+    {
+      "source": "tabla de fechas límite",
+      "text": "Revisar la validación 404",
+      "reason": "hecho antes del corte"
+    }
+  ]
+}

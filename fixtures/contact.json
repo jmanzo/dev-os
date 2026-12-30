@@ -1,0 +1,11 @@
+[
+  {
+    "id": "contact-ana",
+    "organization_id": "org-northwind",
+    "name": "Ana Example",
+    "channels": [
+      { "name": "email", "value": "ana@example.com" },
+      { "name": "whatsapp", "value": "+1 555 0101" }
+    ]
+  }
+]

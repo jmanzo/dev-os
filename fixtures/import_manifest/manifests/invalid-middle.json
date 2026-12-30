@@ -1,0 +1,52 @@
+{
+  "manifest": 1,
+  "folder": "quiet-studio",
+  "fichaUpdated": "2026-11-20",
+  "organizations": [
+    {
+      "slug": "quiet-studio",
+      "name": "Quiet Studio Example"
+    }
+  ],
+  "client": "quiet-studio",
+  "contacts": [
+    {
+      "slug": "ivy-sample",
+      "name": "Ivy Example",
+      "organization": "quiet-studio",
+      "role": "client",
+      "channels": []
+    }
+  ],
+  "engagement": {
+    "name": "Quiet Studio Example, mantenimiento",
+    "engagementType": "ongoing",
+    "stage": "paused"
+  },
+  "channels": [],
+  "notes": [
+    {
+      "id": "note-1",
+      "kind": "rule",
+      "text": "Retomar solo cuando el cliente escriba."
+    },
+    {
+      "id": "note-2",
+      "kind": "decision",
+      "text": "Nota de ejemplo demasiado larga para una nota. Nota de ejemplo demasiado larga para una nota. Nota de ejemplo demasiado larga para una nota. Nota de ejemplo demasiado larga para una nota. Nota de ejemplo demasiado larga para una nota. Nota de ejemplo demasiado larga para una notax"
+    },
+    {
+      "id": "note-3",
+      "kind": "access",
+      "text": "Sin accesos activos."
+    }
+  ],
+  "tasks": [],
+  "documents": [
+    {
+      "id": "doc-1",
+      "path": "bitacora.md",
+      "title": "Bitácora hasta el corte"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE task ADD COLUMN estimate INTEGER NULL CHECK (estimate IS NULL OR estimate BETWEEN 5 AND 480);

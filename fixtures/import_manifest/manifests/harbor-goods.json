@@ -1,0 +1,91 @@
+{
+  "manifest": 1,
+  "folder": "harbor-goods",
+  "fichaUpdated": "2026-12-04",
+  "organizations": [
+    {
+      "slug": "harbor-goods",
+      "name": "Harbor Goods Example Co"
+    }
+  ],
+  "client": "harbor-goods",
+  "contacts": [
+    {
+      "slug": "rita-sample",
+      "name": "Rita Example",
+      "organization": "harbor-goods",
+      "role": "client",
+      "channels": [
+        {
+          "id": "ch-rita-email",
+          "name": "Gmail",
+          "value": "rita@example.com"
+        }
+      ]
+    }
+  ],
+  "engagement": {
+    "name": "Harbor Goods Example Co, tienda",
+    "engagementType": "ongoing",
+    "stage": "active",
+    "serviceLine": "shopify",
+    "source": "referral"
+  },
+  "channels": [
+    {
+      "id": "ch-slack",
+      "name": "Slack",
+      "value": "harbor workspace",
+      "accessHint": "app"
+    }
+  ],
+  "notes": [
+    {
+      "id": "contract-1",
+      "kind": "contract",
+      "text": "Mensual, USD 900, tope de 10 horas por semana."
+    },
+    {
+      "id": "rule-1",
+      "kind": "rule",
+      "text": "Nada sale al cliente sin la revisión de the owner."
+    },
+    {
+      "id": "access-1",
+      "kind": "access",
+      "text": "Shopify admin con la cuenta de colaborador."
+    },
+    {
+      "id": "recurring-1",
+      "kind": "recurring",
+      "text": "Informe semanal cada viernes"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Entregar el tema nuevo",
+      "dueDate": "2026-12-07",
+      "deadline": true,
+      "estimate": 30
+    },
+    {
+      "id": "task-2",
+      "title": "Revisar la velocidad de la tienda"
+    },
+    {
+      "id": "task-3",
+      "title": "Preparar el informe de diciembre",
+      "dueDate": "2026-12-08",
+      "estimate": 60
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "path": "bitacora.md",
+      "title": "Bitácora hasta el corte"
+    }
+  ],
+  "leftOut": []
+}

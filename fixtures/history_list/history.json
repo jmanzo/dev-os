@@ -1,0 +1,35 @@
+{
+  "history": 1,
+  "spends": [
+    { "id": "s-01", "date": "2026-03-02", "amount": "14.99", "source": "upwork", "description": "80 connects" },
+    { "id": "s-02", "date": "2026-04-06", "amount": "29.98", "source": "upwork", "description": "160 connects" },
+    { "id": "s-03", "date": "2026-06-01", "amount": "14.99", "source": "upwork", "description": "80 connects" },
+    { "id": "s-04", "date": "2026-05-15", "amount": "50.00", "source": "referral", "description": "Regalo de agradecimiento", "confirmNewSource": true }
+  ],
+  "pastEngagements": [
+    {
+      "id": "pe-01",
+      "organization": { "name": "Example Pottery Co" },
+      "name": "Example Pottery Co, tienda",
+      "engagementType": "scoped",
+      "source": "upwork",
+      "contractDate": "2026-04-10"
+    },
+    {
+      "id": "pe-02",
+      "organization": { "id": "org_1" },
+      "name": "Northwind landing",
+      "engagementType": "scoped",
+      "source": "referral",
+      "contractDate": "2026-05-20"
+    }
+  ],
+  "sources": [{ "id": "src-01", "engagementId": "eng_4", "source": "referral" }],
+  "contractDates": [{ "id": "cd-01", "engagementId": "eng_4", "date": "2026-07-01" }],
+  "payments": [
+    { "id": "p-01", "engagement": "eng_2", "date": "2026-09-01", "net": "460.00", "gross": "520.00" },
+    { "id": "p-02", "engagement": "eng_4", "date": "2026-07-15", "net": "300.00" },
+    { "id": "p-03", "engagement": "pe-01", "date": "2026-05-02", "net": "320.00" },
+    { "id": "p-04", "engagement": "pe-02", "date": "2026-06-10", "net": "210.00" }
+  ]
+}

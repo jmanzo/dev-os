@@ -1,0 +1,735 @@
+{
+  "access_hint_set": {
+    "subjectKinds": [
+      "contact",
+      "engagement"
+    ],
+    "fields": {
+      "accessHint": {
+        "kind": "text",
+        "optional": false
+      },
+      "channelId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "channel_added": {
+    "subjectKinds": [
+      "contact",
+      "engagement"
+    ],
+    "fields": {
+      "accessHint": {
+        "kind": "text",
+        "optional": true
+      },
+      "confirmNew": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "name": {
+        "kind": "text",
+        "optional": false
+      },
+      "value": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "channel_changed": {
+    "subjectKinds": [
+      "contact",
+      "engagement"
+    ],
+    "fields": {
+      "channelId": {
+        "kind": "text",
+        "optional": false
+      },
+      "value": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "channel_checked": {
+    "subjectKinds": [
+      "contact",
+      "engagement"
+    ],
+    "fields": {
+      "channelId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "channel_retired": {
+    "subjectKinds": [
+      "contact",
+      "engagement"
+    ],
+    "fields": {
+      "channelId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "contact_changed": {
+    "subjectKinds": [
+      "contact"
+    ],
+    "fields": {
+      "name": {
+        "kind": "text",
+        "optional": true
+      },
+      "organizationId": {
+        "kind": "text",
+        "optional": true
+      }
+    }
+  },
+  "contact_created": {
+    "subjectKinds": [
+      "contact"
+    ],
+    "fields": {
+      "name": {
+        "kind": "text",
+        "optional": false
+      },
+      "organizationId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "contact_linked": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "contactId": {
+        "kind": "text",
+        "optional": false
+      },
+      "engagementRole": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "contact_unlinked": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "contactId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "contract_date_set": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "date": {
+        "kind": "date",
+        "optional": false
+      }
+    }
+  },
+  "created_in_error": {
+    "subjectKinds": [
+      "contact",
+      "engagement",
+      "organization"
+    ],
+    "fields": {
+      "reason": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "do_not_contact_set": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {}
+  },
+  "document_added": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "path": {
+        "kind": "text",
+        "optional": false
+      },
+      "title": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "document_changed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "documentId": {
+        "kind": "text",
+        "optional": false
+      },
+      "title": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "engagement_changed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "confirmNewServiceLine": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "confirmNewSource": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "engagementType": {
+        "kind": "text",
+        "optional": true
+      },
+      "folder": {
+        "kind": "text",
+        "optional": true
+      },
+      "name": {
+        "kind": "text",
+        "optional": true
+      },
+      "serviceLine": {
+        "kind": "text",
+        "optional": true
+      },
+      "source": {
+        "kind": "text",
+        "optional": true
+      }
+    }
+  },
+  "engagement_closed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "closeReason": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "engagement_created": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "confirmNewServiceLine": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "confirmNewSource": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "earlierEngagementId": {
+        "kind": "text",
+        "optional": true
+      },
+      "engagementType": {
+        "kind": "text",
+        "optional": false
+      },
+      "folder": {
+        "kind": "text",
+        "optional": true
+      },
+      "name": {
+        "kind": "text",
+        "optional": false
+      },
+      "organizationId": {
+        "kind": "text",
+        "optional": false
+      },
+      "serviceLine": {
+        "kind": "text",
+        "optional": true
+      },
+      "source": {
+        "kind": "text",
+        "optional": true
+      },
+      "stage": {
+        "kind": "text",
+        "optional": true
+      }
+    }
+  },
+  "engagement_reopened": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "stage": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "engagement_role_changed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "contactId": {
+        "kind": "text",
+        "optional": false
+      },
+      "engagementRole": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "event_voided": {
+    "subjectKinds": [
+      "contact",
+      "engagement",
+      "organization",
+      "source"
+    ],
+    "fields": {
+      "reason": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "follow_up_set": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "date": {
+        "kind": "date",
+        "optional": false
+      },
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_added": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "confirmNewServiceLine": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "confirmNewSource": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "contactId": {
+        "kind": "text",
+        "optional": true
+      },
+      "serviceLine": {
+        "kind": "text",
+        "optional": false
+      },
+      "source": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_contact_changed": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "contactId": {
+        "kind": "text",
+        "optional": false
+      },
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_converted": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "engagementId": {
+        "kind": "text",
+        "optional": false
+      },
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_created_in_error": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      },
+      "reason": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_dropped": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      },
+      "reason": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_note_added": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      },
+      "text": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "lead_note_retired": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      },
+      "noteId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "log_entry_added": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "taskId": {
+        "kind": "text",
+        "optional": true
+      },
+      "text": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "note_added": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "noteKind": {
+        "kind": "text",
+        "optional": false
+      },
+      "text": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "note_retired": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "noteId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "organization_changed": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "name": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "organization_created": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "name": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "payment_added": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "date": {
+        "kind": "date",
+        "optional": false
+      },
+      "grossCents": {
+        "kind": "integer",
+        "optional": true,
+        "min": 1,
+        "max": 100000000
+      },
+      "netCents": {
+        "kind": "integer",
+        "optional": false,
+        "min": 1,
+        "max": 100000000
+      }
+    }
+  },
+  "spend_added": {
+    "subjectKinds": [
+      "source"
+    ],
+    "fields": {
+      "amountCents": {
+        "kind": "integer",
+        "optional": false,
+        "min": 1,
+        "max": 100000000
+      },
+      "confirmNewSource": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "date": {
+        "kind": "date",
+        "optional": false
+      },
+      "description": {
+        "kind": "text",
+        "optional": false
+      },
+      "source": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "stage_changed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "stage": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "task_added": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "deadline": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "dueDate": {
+        "kind": "date",
+        "optional": true
+      },
+      "estimate": {
+        "kind": "integer",
+        "optional": true,
+        "min": 5,
+        "max": 480
+      },
+      "title": {
+        "kind": "text",
+        "optional": false
+      },
+      "waitingOn": {
+        "kind": "text",
+        "optional": true
+      }
+    }
+  },
+  "task_changed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "deadline": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "dueDate": {
+        "kind": "date",
+        "optional": true,
+        "nullable": true
+      },
+      "estimate": {
+        "kind": "integer",
+        "optional": true,
+        "nullable": true,
+        "min": 5,
+        "max": 480
+      },
+      "taskId": {
+        "kind": "text",
+        "optional": false
+      },
+      "title": {
+        "kind": "text",
+        "optional": true
+      },
+      "waitingOn": {
+        "kind": "text",
+        "optional": true,
+        "nullable": true
+      }
+    }
+  },
+  "task_closed": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "taskId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "task_dropped": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "taskId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "touch_added": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "channel": {
+        "kind": "text",
+        "optional": false
+      },
+      "confirmNewChannel": {
+        "kind": "boolean",
+        "optional": true
+      },
+      "followUp": {
+        "kind": "date",
+        "optional": true
+      },
+      "leadId": {
+        "kind": "text",
+        "optional": false
+      },
+      "summary": {
+        "kind": "text",
+        "optional": false
+      },
+      "warmUp": {
+        "kind": "boolean",
+        "optional": true
+      }
+    }
+  },
+  "waiting_on_cleared": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {}
+  },
+  "waiting_on_set": {
+    "subjectKinds": [
+      "engagement"
+    ],
+    "fields": {
+      "contactId": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  },
+  "website_set": {
+    "subjectKinds": [
+      "organization"
+    ],
+    "fields": {
+      "website": {
+        "kind": "text",
+        "optional": false
+      }
+    }
+  }
+}
